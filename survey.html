@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>アンケート</title>
+</head>
+<body>
+  <h1>アンケート</h1>
+  
+  <h2>質問1: あなたのXの利用頻度は？</h2>
+  <input type="radio" id="freq1" name="frequency" value="daily">
+  <label for="freq1">毎日</label><br>
+  <input type="radio" id="freq2" name="frequency" value="weekly">
+  <label for="freq2">週に数回</label><br>
+  <input type="radio" id="freq3" name="frequency" value="monthly">
+  <label for="freq3">月に数回</label><br>
+  <input type="radio" id="freq4" name="frequency" value="rarely">
+  <label for="freq4">ほとんど使わない</label><br>
+
+  <h2>質問2: Xであなたが最も使う機能は？</h2>
+  <input type="checkbox" id="feat1" name="feature" value="posts">
+  <label for="feat1">投稿</label><br>
+  <input type="checkbox" id="feat2" name="feature" value="messages">
+  <label for="feat2">メッセージ</label><br>  
+  <input type="checkbox" id="feat3" name="feature" value="search">
+  <label for="feat3">検索</label><br>
+  <input type="checkbox" id="feat4" name="feature" value="trends">
+  <label for="feat4">トレンド</label><br>
+
+  <h2>質問3: Xに追加してほしい機能はありますか？</h2>
+  <textarea id="new_feature" name="new_feature" rows="4" cols="50"></textarea>
+
+  <br><br>
+  <input type="submit" value="送信">
+</body>
+</html>

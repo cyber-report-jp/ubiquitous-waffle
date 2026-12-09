@@ -85,9 +85,7 @@ function checkReady() {
 const v1 = document.getElementById('opt1').value.trim();
 const v2 = document.getElementById('opt2').value.trim();
 document.getElementById('sendBtn').disabled = !(v1 && v2);
-}
-
-function clearInputs() {
+}function clearInputs() {
   document.getElementById('opt1').value = '';
   document.getElementById('opt2').value = '';
   document.getElementById('sendBtn').disabled = true;
@@ -125,9 +123,7 @@ async function send() {
     setStatus('success', 'ご回答ありがとうございました。審査完了までしばらくお待ちください。');
     clearInputs();
   } catch (e) { setStatus('error', 'ネットワークエラーが発生しました'); }
-}
-
-});
+}});
 </script>
 
 </body>
